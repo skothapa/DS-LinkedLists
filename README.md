@@ -1,2 +1,2 @@
 # DS-LinkedLists
-Linked List operations written on python code
+Linked List operations written using python code
